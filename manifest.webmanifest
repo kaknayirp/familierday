@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "FamiliarDay – Daily Activity Guidance",
+  "short_name": "FamiliarDay",
+  "description": "Gentle, step-by-step guidance for everyday activities, a calm Today board, memory games and a companion for people living with memory difficulties.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EFE6D6",
+  "theme_color": "#EFE6D6",
+  "lang": "en",
+  "categories": ["health", "lifestyle", "medical"],
+  "icons": [
+    { "src": "./app-icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./app-icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./app-icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./app-icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Today", "short_name": "Today", "url": "./?section=today", "icons": [{ "src": "./app-icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "AI Companion", "short_name": "Companion", "url": "./?section=companion", "icons": [{ "src": "./app-icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

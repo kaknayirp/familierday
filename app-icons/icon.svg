@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- FamiliarDay app icon: the header's sun mark on a soft dawn sky.
+       Full-bleed square; the artwork stays inside the central 80% safe zone
+       so any OS mask (circle, squircle) keeps it whole. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3C9A0"/>
+      <stop offset="0.55" stop-color="#F4E8D6"/>
+      <stop offset="1" stop-color="#D5E4D8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF6E6" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFF6E6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <circle cx="256" cy="256" r="170" fill="url(#glow)"/>
+  <circle cx="256" cy="256" r="88" fill="#C98770"/>
+  <circle cx="256" cy="256" r="48" fill="#FFFEFA" opacity="0.6"/>
+  <g stroke="#34483D" stroke-width="20" stroke-linecap="round">
+    <path d="M256 96V128M256 384V416M96 256H128M384 256H416"/>
+    <path d="M143 143L165 165M347 347L369 369M369 143L347 165M165 347L143 369"/>
+  </g>
+</svg>

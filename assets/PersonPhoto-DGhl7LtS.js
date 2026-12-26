@@ -1,0 +1,1 @@
+import{t as e}from"./useObjectUrl-C2N8ySgs.js";import{n as t}from"./jsx-runtime-Cmabhpq6.js";function n({photo:n,className:r=``}){let i=e(n);return i?t(`img`,{className:`person-photo ${r}`,src:i,alt:``}):t(`span`,{className:`person-photo person-photo--none ${r}`,"aria-hidden":`true`,children:`🙂`})}export{n as t};

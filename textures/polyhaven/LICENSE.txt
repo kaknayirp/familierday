@@ -1,0 +1,5 @@
+Textures in this folder and public/hdri/lebombo_1k.hdr are from Poly Haven
+(https://polyhaven.com) and are released under CC0 1.0 (public domain).
+Assets: wood_floor, plastered_wall, long_white_tiles, marble_01,
+oak_veneer_01, dark_wood, rough_linen, waffle_pique_cotton; HDRI: lebombo.
+1K JPG maps (diffuse, OpenGL normal, roughness); large maps re-encoded at quality 78.

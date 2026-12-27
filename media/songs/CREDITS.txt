@@ -1,0 +1,11 @@
+The ready songs of Sing-along
+
+Words and tunes are in the public domain:
+- Twinkle, Twinkle, Little Star: words by Jane Taylor (1806), to a French tune of the 1700s.
+- Happy Birthday to You: tune by Patty and Mildred Hill (1893).
+- Auld Lang Syne: Robert Burns (1788), to a traditional Scottish tune.
+
+The recordings were arranged and made for FamiliarDay, with the MuseScore_General SoundFont
+(MIT; its full notice is in movie/CREDITS.txt).
+
+The example people in media/examples are cartoons made for FamiliarDay. Their voices are Kokoro (Apache-2.0).

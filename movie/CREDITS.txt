@@ -1,7 +1,7 @@
-The Star Swan, a FamiliarDay film
+The Star Swan, Diwali Night, Two Cups of Chai and The Boy on the Third Bench: FamiliarDay films
 
 Music: written for FamiliarDay and played with the MuseScore_General SoundFont.
-Voice: Kokoro (Apache-2.0), voice af_heart.
+Voice: Kokoro (Apache-2.0), voice af_heart in The Star Swan; several of its voices in Memo's movies.
 Lettering: Cormorant Garamond (SIL Open Font License, see fonts/LICENSE.txt).
 Pictures, water, birds and other sounds: made for FamiliarDay.
 

@@ -1,1 +1,0 @@
-import{i as e}from"./jsx-runtime-X8nOHv5a.js";var t=e();function n(e){let[n,r]=(0,t.useState)(null);return(0,t.useEffect)(()=>{if(!e){r(null);return}let t=URL.createObjectURL(e);return r(t),()=>URL.revokeObjectURL(t)},[e]),n}export{n as t};

@@ -1,0 +1,9 @@
+import{$a as e,Bn as t,In as n,U as r,Vi as i,ft as a}from"./three.core-Df5HZj1c.js";var o=-.75,s=new e(.46,.42,-.86).normalize();function c(e){let t=e>>>0;return()=>{t=t+0x6d2b79f5>>>0;let e=Math.imul(t^t>>>15,1|t);return e=e+Math.imul(e^e>>>7,61|e)^e,((e^e>>>14)>>>0)/4294967296}}function l(e,r=256){let o=()=>{let t=new Float32Array(r*r),n=.5;for(let i=4;i<=64;i*=2){let a=Float32Array.from({length:i*i},e),o=i/r;for(let e=0;e<r;e+=1){let s=e*o,c=Math.floor(s),l=(s-c)**2*(3-2*(s-c));for(let s=0;s<r;s+=1){let u=s*o,d=Math.floor(u),f=(u-d)**2*(3-2*(u-d)),p=(e,t)=>a[t%i*i+e%i],m=p(d,c)*(1-f)+p(d+1,c)*f,h=p(d,c+1)*(1-f)+p(d+1,c+1)*f;t[e*r+s]+=(m*(1-l)+h*l)*n}}n*=.5}return t},[s,c]=[o(),o()],l=new Uint8Array(r*r*4);for(let e=0;e<r;e+=1)for(let t=0;t<r;t+=1){let n=e*r+t,i=s[e*r+(t+1)%r]-s[e*r+(t-1+r)%r],a=s[(e+1)%r*r+t]-s[(e-1+r)%r*r+t];l[n*4]=s[n]*255,l[n*4+1]=c[n]*255,l[n*4+2]=Math.max(0,Math.min(255,128+i*1500)),l[n*4+3]=Math.max(0,Math.min(255,128+a*1500))}let u=new a(l,r,r);return u.wrapS=i,u.wrapT=i,u.magFilter=n,u.minFilter=t,u.generateMipmaps=!0,u.anisotropy=4,u.needsUpdate=!0,u}function u(){return{uTime:{value:0},uPx:{value:1e3},uNoise:{value:l(c(11))},uZenith:{value:new r},uMid:{value:new r},uHorizon:{value:new r},uSun:{value:new r},uSunDir:{value:new e(-.35,.05,-1).normalize()},uSunDisc:{value:0},uMoonDir:{value:s},uMoon:{value:1},uStars:{value:0},uMilky:{value:0},uAurora:{value:0},uAmbient:{value:new r}}}var d=`
+uniform float uMirror;
+vec3 inLake(vec3 p) {
+  if (uMirror < 0.5) return p;
+  p.y = ${(2*o).toFixed(2)} - p.y;
+  p.x += sin(p.y * 2.6 + p.z * 0.7 + uTime * 1.3) * 0.05 * (1.0 + abs(p.y) * 0.05);
+  return p;
+}
+`,f=e=>{let t=Math.min(1,Math.max(0,e));return t*t*(3-2*t)},p=(e,t,n)=>e+(t-e)*n;export{p as a,c as i,o as n,f as o,u as r,d as t};

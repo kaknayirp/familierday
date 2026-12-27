@@ -1,0 +1,1 @@
+import{o as e}from"./translate-NjL6ao11.js";import{n as t}from"./caregiverStorage-_Zt6K-YW.js";var n=t=>t.thing?e(t.name):t.name,r=n=>t.includes(n.name)?e(n.name):n.name,i=e=>e.arSupported&&!e.isHeadset;export{n,r,i as t};
